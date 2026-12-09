@@ -123,10 +123,10 @@ body {
 .producto h3,
 .nombre { font-size: 1.2rem; font-weight: 700; margin: .75rem 0 .25rem; }
 
-/* TODO G2: corregir el contraste del precio más adelante */
+/* G2: contraste corregido para los precios */
 .precio {
   font-weight: 700;
-  color: #b59a7e;
+  color: var(--cafe);
 }
 
 /* ----- Historia ----- */
