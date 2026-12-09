@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Participa en las catas de café de Café Altamira.">
+    <title>Eventos y catas | Café Altamira</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header class="encabezado">
+        <img src="img/grano.svg" alt="" width="40" height="40">
+        <h1>Café Altamira</h1>
+
+        <nav aria-label="Principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#cafes">Nuestros cafés</a></li>
+                <li><a href="index.html#historia">Nuestra historia</a></li>
+                <li><a href="index.html#suscripcion">Suscripción</a></li>
+                <li><a href="eventos.html" aria-current="page">Eventos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+
+        <section aria-labelledby="titulo-eventos">
+            <h2 id="titulo-eventos">Catas de café</h2>
+            <p>Descubre nuevos sabores y aprende sobre el mundo del café en nuestras experiencias.</p>
+
+            <figure>
+                <img src="img/finca.svg" alt="Paisaje de una finca cafetera donde se cultivan los granos de café">
+                <figcaption>Conoce el origen de nuestros cafés.</figcaption>
+            </figure>
+        </section>
+
+        <section aria-labelledby="titulo-proximas">
+            <h2 id="titulo-proximas">Próximas catas</h2>
+
+            <article class="producto">
+                <h3>Cata de café tradicional</h3>
+                <p>Descubre los aromas y sabores de nuestro café tradicional.</p>
+                <p>Fecha: <time datetime="2026-12-15T16:00">15 de diciembre de 2026, 4:00 p. m.</time></p>
+                <p>Cupos disponibles: 10 personas.</p>
+                <p>Precio: $25.000 por persona.</p>
+                <img src="img/cafe-geisha.svg" alt="Granos de café seleccionados para una cata tradicional">
+            </article>
+
+            <article class="producto">
+                <h3>Cata de café especial</h3>
+                <p>Experimenta los sabores únicos de nuestros cafés especiales.</p>
+                <p>Fecha: <time datetime="2026-12-18T16:00">18 de diciembre de 2026, 4:00 p. m.</time></p>
+                <p>Cupos disponibles: 8 personas.</p>
+                <p>Precio: $35.000 por persona.</p>
+                <img src="img/cafe-honey.svg" alt="Preparación de café especial para degustación">
+            </article>
+
+            <article class="producto">
+                <h3>Cata de métodos de preparación</h3>
+                <p>Aprende cómo cambia el sabor del café según su método de preparación.</p>
+                <p>Fecha: <time datetime="2026-12-20T10:00">20 de diciembre de 2026, 10:00 a. m.</time></p>
+                <p>Cupos disponibles: 12 personas.</p>
+                <p>Precio: $30.000 por persona.</p>
+                <img src="img/finca.svg" alt="Espacio de preparación y degustación de café">
+            </article>
+        </section>
+
+        <section aria-labelledby="titulo-inscripcion">
+            <h2 id="titulo-inscripcion">Inscríbete a una cata</h2>
+
+            <form>
+                <div>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div>
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+
+                <fieldset>
+                    <legend>Selecciona la cata a la que deseas asistir:</legend>
+
+                    <div>
+                        <input type="radio" id="cata1" name="cata" value="tradicional" required>
+                        <label for="cata1">Cata de café tradicional</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="cata2" name="cata" value="especial">
+                        <label for="cata2">Cata de café especial</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="cata3" name="cata" value="metodos">
+                        <label for="cata3">Cata de métodos de preparación</label>
+                    </div>
+                </fieldset>
+
+                <div>
+                    <input type="checkbox" id="datos" name="datos" required>
+                    <label for="datos">Acepto el tratamiento de datos personales.</label>
+                </div>
+
+                <button type="submit">Enviar inscripción</button>
+            </form>
+        </section>
+
+        <section aria-labelledby="titulo-verificacion">
+            <h2 id="titulo-verificacion">Mi lista de verificación</h2>
+
+            <ul>
+                <li>[x] Dado que un usuario ingresa a eventos.html, cuando carga la página, entonces encuentra el encabezado y la navegación.</li>
+                <li>[x] Dado que un usuario utiliza un lector de pantalla, cuando navega por las catas, entonces encuentra títulos organizados correctamente.</li>
+                <li>[x] Dado que un usuario consulta una cata, cuando revisa su información, entonces encuentra fecha, cupos y precio.</li>
+                <li>[x] Dado que un usuario desea inscribirse, cuando completa el formulario, entonces encuentra campos obligatorios.</li>
+                <li>[x] Dado que un usuario selecciona una cata, cuando revisa las opciones, entonces puede elegir mediante botones de radio agrupados.</li>
+                <li>[x] Dado que una imagen es decorativa, cuando se utiliza, entonces tiene un texto alternativo vacío.</li>
+                <li>[x] Dado que un usuario navega con teclado, cuando ingresa a la página, entonces encuentra el enlace para saltar al contenido.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>&copy; 2026 Café Altamira. Todos los derechos reservados.</p>
+        <address>
+            Contacto:
+            <a href="mailto:info@cafealtamira.com">info@cafealtamira.com</a>
+        </address>
+    </footer>
+
+</body>
+</html>
